@@ -30,4 +30,4 @@ If the S3's 5V pin does not supply power from the port you use, feed the shield 
 ## Tuning (platformio.ini)
 
 `BOARD_LCD_PCLK_HZ` (default 10 MHz), `BOARD_LCD_ROTATION` (1 or 3).
-Colours swapped or negative: `BOARD_LCD_BGR` / `BOARD_LCD_INVERT` in `main/board.h`.
+Colours swapped or negative: `BOARD_LCD_BGR` / `BOARD_LCD_INVERT` in `main/board.h`. 
