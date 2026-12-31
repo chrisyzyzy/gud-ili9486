@@ -3,8 +3,6 @@
 USB monitor for Linux: ESP32-S3 + 3.5" 8-bit parallel ILI9486 shield (480x320), using the `gud` driver.
 PlatformIO / ESP-IDF. Internal SRAM only (PSRAM not needed), no touch, no SD.
 
-**Status: not yet compiled or tested on hardware.**
-
 ## Wiring
 
 | Shield | ESP32-S3 |
