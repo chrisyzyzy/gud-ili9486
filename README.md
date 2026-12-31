@@ -1,12 +1,15 @@
 # gud-ili9486
 
-USB monitor for Linux: ESP32-S3 + 3.5" 8-bit parallel ILI9486 shield (480x320), using the `gud` driver.  
-PlatformIO / ESP-IDF. Internal SRAM only (PSRAM not needed), no touch, no SD.
+USB monitor firmware for Linux and Windows built for an **ESP32-S3** paired with a **3.5" 8-bit parallel ILI9486 shield (480x320)** using the `gud` protocol. 
+
+* **Framework:** PlatformIO / ESP-IDF
+* **Memory:** Internal SRAM only (PSRAM not required)
+* **Not Included:** Touch input and SD card support
 
 ## Supported Operating Systems
 
 * **Linux:** Supported natively via the mainline `gud` kernel driver.
-* **Windows:** Supported via the third-party [gud-windows-driver](https://github.com/1linux/gud-windows-driver).
+* **Windows:** Supported via the third-party [gud-windows-driver](https://github.com). If you're on Windows, visit the repository and follow the setup instructions.
 
 ## Wiring
 
