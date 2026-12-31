@@ -9,7 +9,7 @@ USB monitor firmware for Linux and Windows built for an **ESP32-S3** paired with
 ## Supported Operating Systems
 
 * **Linux:** Supported natively via the mainline `gud` kernel driver.
-* **Windows:** Supported via the third-party [gud-windows-driver](https://github.com). If you're on Windows, visit the repository and follow the setup instructions.
+* **Windows:** Supported via the third-party [gud-windows-driver](https://github.com/1linux/gud-windows-driver) If you're on Windows, visit the repository and follow the setup instructions.
 
 ## Wiring
 
