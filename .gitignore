@@ -14,3 +14,5 @@ host/gud-module/modules.order
 __pycache__/
 *.bin
 sdkconfig.*.bak
+.pio/
+.vscode/
